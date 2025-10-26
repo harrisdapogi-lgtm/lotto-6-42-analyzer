@@ -1,0 +1,22 @@
+# --- Python cache & temp files ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.tmp
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+
+# --- Data & CSV files (optional, to keep repo clean) ---
+lotto_6_42_history.csv
+lotto_6_42_history_manual.csv
+lotto_6_42_predictions_log.csv
+
+# --- Jupyter / IDE files ---
+*.ipynb_checkpoints
+.vscode/
+.idea/
+.env
